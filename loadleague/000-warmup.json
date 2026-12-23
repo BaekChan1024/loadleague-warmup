@@ -1,7 +1,7 @@
 {
-  "format": 1,
+  "format": 2,
   "judge": {
-    "version": "8b1a53e"
+    "version": "bf1188c"
   },
   "problem": {
     "id": "000-warmup",
@@ -21,9 +21,17 @@
     "docker": "24.0.2",
     "note": ""
   },
-  "seed": 8452372862003900,
-  "started_at": "2026-12-23T13:54:05.373199916Z",
-  "finished_at": "2026-12-23T13:54:46.646624797Z",
+  "limits": {
+    "app": {
+      "instances": 1,
+      "cpus": 1,
+      "memory_mb": 256
+    },
+    "parts": []
+  },
+  "seed": 4317856689971446,
+  "started_at": "2026-12-23T15:13:41.084794335Z",
+  "finished_at": "2026-12-23T15:14:24.666768508Z",
   "passed_level": 3,
   "levels": [
     {
@@ -34,7 +42,7 @@
       "verdict": "passed",
       "attempts": 1,
       "reasons": [],
-      "startup_ms": 295,
+      "startup_ms": 262,
       "requests": {
         "planned": 500,
         "ok": 500,
@@ -48,14 +56,25 @@
         "success_rate": 1
       },
       "latency_ms": {
-        "p50": 0.84,
-        "p90": 41.3,
-        "p99": 44.61,
-        "max": 54.93
+        "p50": 0.37,
+        "p90": 40.52,
+        "p99": 41.79,
+        "max": 44.91
       },
       "lag_ms": {
-        "p99": 1.53,
-        "max": 6.74
+        "p99": 1.03,
+        "max": 1.08
+      },
+      "resources": {
+        "app": [
+          {
+            "instance": 1,
+            "cpu_avg": 0.04,
+            "cpu_throttled_ms": 0,
+            "memory_peak_mb": 30.5
+          }
+        ],
+        "parts": []
       },
       "violations": [],
       "timeline": [
@@ -64,80 +83,80 @@
           "planned": 50,
           "ok": 50,
           "failed": 0,
-          "p50_ms": 0.86,
-          "p99_ms": 50.99
+          "p50_ms": 0.45,
+          "p99_ms": 43.62
         },
         {
           "t": 1,
           "planned": 50,
           "ok": 50,
           "failed": 0,
-          "p50_ms": 0.9,
-          "p99_ms": 42.38
+          "p50_ms": 0.43,
+          "p99_ms": 42.16
         },
         {
           "t": 2,
           "planned": 50,
           "ok": 50,
           "failed": 0,
-          "p50_ms": 0.9,
-          "p99_ms": 41.9
+          "p50_ms": 0.39,
+          "p99_ms": 41.74
         },
         {
           "t": 3,
           "planned": 50,
           "ok": 50,
           "failed": 0,
-          "p50_ms": 0.95,
-          "p99_ms": 42.78
+          "p50_ms": 0.46,
+          "p99_ms": 44.91
         },
         {
           "t": 4,
           "planned": 50,
           "ok": 50,
           "failed": 0,
-          "p50_ms": 0.87,
-          "p99_ms": 42.31
+          "p50_ms": 0.37,
+          "p99_ms": 42.3
         },
         {
           "t": 5,
           "planned": 50,
           "ok": 50,
           "failed": 0,
-          "p50_ms": 0.8,
-          "p99_ms": 46.4
+          "p50_ms": 0.35,
+          "p99_ms": 41.48
         },
         {
           "t": 6,
           "planned": 50,
           "ok": 50,
           "failed": 0,
-          "p50_ms": 0.9,
-          "p99_ms": 54.93
+          "p50_ms": 0.34,
+          "p99_ms": 41.6
         },
         {
           "t": 7,
           "planned": 50,
           "ok": 50,
           "failed": 0,
-          "p50_ms": 0.7,
-          "p99_ms": 42.26
+          "p50_ms": 0.31,
+          "p99_ms": 41.7
         },
         {
           "t": 8,
           "planned": 50,
           "ok": 50,
           "failed": 0,
-          "p50_ms": 0.54,
-          "p99_ms": 42.35
+          "p50_ms": 0.3,
+          "p99_ms": 41.79
         },
         {
           "t": 9,
           "planned": 50,
           "ok": 50,
           "failed": 0,
-          "p50_ms": 0.67,
-          "p99_ms": 45.41
+          "p50_ms": 0.29,
+          "p99_ms": 40.96
         }
       ]
     },
@@ -149,7 +168,7 @@
       "verdict": "passed",
       "attempts": 1,
       "reasons": [],
-      "startup_ms": 281,
+      "startup_ms": 247,
       "requests": {
         "planned": 2000,
         "ok": 2000,
@@ -163,14 +182,25 @@
         "success_rate": 1
       },
       "latency_ms": {
-        "p50": 0.41,
-        "p90": 40.7,
-        "p99": 42.3,
-        "max": 43.61
+        "p50": 0.35,
+        "p90": 40.45,
+        "p99": 42.19,
+        "max": 45.65
       },
       "lag_ms": {
-        "p99": 1.06,
-        "max": 2.54
+        "p99": 1.07,
+        "max": 1.79
+      },
+      "resources": {
+        "app": [
+          {
+            "instance": 1,
+            "cpu_avg": 0.1,
+            "cpu_throttled_ms": 5,
+            "memory_peak_mb": 39.2
+          }
+        ],
+        "parts": []
       },
       "violations": [],
       "timeline": [
@@ -179,80 +209,80 @@
           "planned": 200,
           "ok": 200,
           "failed": 0,
-          "p50_ms": 0.5,
-          "p99_ms": 42.23
+          "p50_ms": 0.4,
+          "p99_ms": 42.27
         },
         {
           "t": 1,
           "planned": 200,
           "ok": 200,
           "failed": 0,
-          "p50_ms": 0.49,
-          "p99_ms": 42.39
+          "p50_ms": 0.36,
+          "p99_ms": 41.65
         },
         {
           "t": 2,
           "planned": 200,
           "ok": 200,
           "failed": 0,
-          "p50_ms": 0.41,
-          "p99_ms": 41.68
+          "p50_ms": 0.38,
+          "p99_ms": 42.26
         },
         {
           "t": 3,
           "planned": 200,
           "ok": 200,
           "failed": 0,
-          "p50_ms": 0.39,
-          "p99_ms": 42.35
+          "p50_ms": 0.29,
+          "p99_ms": 41.6
         },
         {
           "t": 4,
           "planned": 200,
           "ok": 200,
           "failed": 0,
-          "p50_ms": 0.38,
-          "p99_ms": 42.18
+          "p50_ms": 0.37,
+          "p99_ms": 41.6
         },
         {
           "t": 5,
           "planned": 200,
           "ok": 200,
           "failed": 0,
-          "p50_ms": 0.42,
-          "p99_ms": 42.31
+          "p50_ms": 0.36,
+          "p99_ms": 41.79
         },
         {
           "t": 6,
           "planned": 200,
           "ok": 200,
           "failed": 0,
-          "p50_ms": 0.41,
-          "p99_ms": 42.35
+          "p50_ms": 0.28,
+          "p99_ms": 41.6
         },
         {
           "t": 7,
           "planned": 200,
           "ok": 200,
           "failed": 0,
-          "p50_ms": 0.4,
-          "p99_ms": 42.2
+          "p50_ms": 0.34,
+          "p99_ms": 41.77
         },
         {
           "t": 8,
           "planned": 200,
           "ok": 200,
           "failed": 0,
-          "p50_ms": 0.33,
-          "p99_ms": 41.41
+          "p50_ms": 0.32,
+          "p99_ms": 41.56
         },
         {
           "t": 9,
           "planned": 200,
           "ok": 200,
           "failed": 0,
-          "p50_ms": 0.4,
-          "p99_ms": 42.29
+          "p50_ms": 0.32,
+          "p99_ms": 42.26
         }
       ]
     },
@@ -264,7 +294,7 @@
       "verdict": "passed",
       "attempts": 1,
       "reasons": [],
-      "startup_ms": 250,
+      "startup_ms": 287,
       "requests": {
         "planned": 5000,
         "ok": 5000,
@@ -278,14 +308,25 @@
         "success_rate": 1
       },
       "latency_ms": {
-        "p50": 0.4,
-        "p90": 40.78,
-        "p99": 42.19,
-        "max": 58.6
+        "p50": 0.38,
+        "p90": 40.8,
+        "p99": 42,
+        "max": 48.08
       },
       "lag_ms": {
-        "p99": 1.1,
-        "max": 17.43
+        "p99": 1.07,
+        "max": 1.43
+      },
+      "resources": {
+        "app": [
+          {
+            "instance": 1,
+            "cpu_avg": 0.21,
+            "cpu_throttled_ms": 39,
+            "memory_peak_mb": 39.9
+          }
+        ],
+        "parts": []
       },
       "violations": [],
       "timeline": [
@@ -294,56 +335,56 @@
           "planned": 500,
           "ok": 500,
           "failed": 0,
-          "p50_ms": 0.44,
-          "p99_ms": 42.1
+          "p50_ms": 0.38,
+          "p99_ms": 41.89
         },
         {
           "t": 1,
           "planned": 500,
           "ok": 500,
           "failed": 0,
-          "p50_ms": 0.42,
-          "p99_ms": 42.01
+          "p50_ms": 0.38,
+          "p99_ms": 41.99
         },
         {
           "t": 2,
           "planned": 500,
           "ok": 500,
           "failed": 0,
-          "p50_ms": 0.42,
-          "p99_ms": 43.33
+          "p50_ms": 0.39,
+          "p99_ms": 41.91
         },
         {
           "t": 3,
           "planned": 500,
           "ok": 500,
           "failed": 0,
-          "p50_ms": 0.42,
-          "p99_ms": 42.26
+          "p50_ms": 0.39,
+          "p99_ms": 41.97
         },
         {
           "t": 4,
           "planned": 500,
           "ok": 500,
           "failed": 0,
-          "p50_ms": 0.37,
-          "p99_ms": 42.06
+          "p50_ms": 0.38,
+          "p99_ms": 41.98
         },
         {
           "t": 5,
           "planned": 500,
           "ok": 500,
           "failed": 0,
-          "p50_ms": 0.4,
-          "p99_ms": 42.09
+          "p50_ms": 0.37,
+          "p99_ms": 41.99
         },
         {
           "t": 6,
           "planned": 500,
           "ok": 500,
           "failed": 0,
-          "p50_ms": 0.38,
-          "p99_ms": 41.94
+          "p50_ms": 0.37,
+          "p99_ms": 42.09
         },
         {
           "t": 7,
@@ -351,14 +392,14 @@
           "ok": 500,
           "failed": 0,
           "p50_ms": 0.39,
-          "p99_ms": 42.44
+          "p99_ms": 41.93
         },
         {
           "t": 8,
           "planned": 500,
           "ok": 500,
           "failed": 0,
-          "p50_ms": 0.38,
+          "p50_ms": 0.36,
           "p99_ms": 41.92
         },
         {
